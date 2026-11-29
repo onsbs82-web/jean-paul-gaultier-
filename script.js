@@ -64,13 +64,3 @@ slider.addEventListener('scrollend', () => {
 // Kick off the 4-second auto-slide when the page loads
 resetTimer();
 
-function move(){
-  document.getElementById("ifr").style.left=0
-}
-function apear(){
-  document.getElementById("blurer").classList.remove('hide')
-}
-function moveback(){
-  document.getElementById("ifr").style.left=-999+"%"
-  document.getElementById("blurer").classList.add('hide')
-}
